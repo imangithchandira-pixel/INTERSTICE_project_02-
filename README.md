@@ -4,6 +4,7 @@ An interactive study of the Interstice stone arch pavilion in Attidiya, Dehiwala
 
 Open `index.html` in a browser. It is a single file; only the 3D view needs an internet connection.
 
-- **Sun & Shadows:** moving shadows, 3D model, sun hours on the ground and on each arch
-- **Tree Growth, Rain Map, Wind Map**
+- **3D Pavilion (home):** orbit, plan and inside views, habitat layers, play the day
+- **Sun & Shadows:** moving shadows, 3D sun path, sun hours on the ground and on each arch
+- **Tree Growth, Rain, Wind**
 - **Model & Scale:** all sizes at 1″ = 2′, with model photos and drawings
